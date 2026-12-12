@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.4](https://github.com/compliance-framework/plugin-local-ssh/compare/v0.5.3...v0.5.4) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** update security fixes (gomod) [security] ([#58](https://github.com/compliance-framework/plugin-local-ssh/issues/58)) ([b02d264](https://github.com/compliance-framework/plugin-local-ssh/commit/b02d264825954b2057ea807960295ae608d03175))
+
 ## [0.5.3](https://github.com/compliance-framework/plugin-local-ssh/compare/v0.5.2...v0.5.3) (2026-12-02)
 
 
