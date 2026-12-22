@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.5.4](https://github.com/compliance-framework/plugin-local-ssh/compare/v0.5.3...v0.5.4) (2026-12-22)
+
+
+### Bug Fixes
+
+* **deps:** bump agent to v0.10.0 ([#60](https://github.com/compliance-framework/plugin-local-ssh/issues/60)) ([bf8ca65](https://github.com/compliance-framework/plugin-local-ssh/commit/bf8ca65b90880f37160b701c8e2f0995ac5fa932))
+* **deps:** update security fixes (gomod) [security] ([#58](https://github.com/compliance-framework/plugin-local-ssh/issues/58)) ([b02d264](https://github.com/compliance-framework/plugin-local-ssh/commit/b02d264825954b2057ea807960295ae608d03175))
+
 ## [0.5.3](https://github.com/compliance-framework/plugin-local-ssh/compare/v0.5.2...v0.5.3) (2026-12-02)
 
 
